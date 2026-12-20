@@ -1,7 +1,7 @@
 const movies = [
   {
     id: 1,
-    title: "Hành Tinh Cát: Phần 2",
+    title: "Hành Tinh Cát: Phần 3",
     year: 2024,
     genre: "Khoa học viễn tưởng",
     rating: 8.6,
